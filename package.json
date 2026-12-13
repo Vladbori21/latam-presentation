@@ -4,7 +4,9 @@
   "scripts": {
     "dev": "slidev --open",
     "build": "slidev build",
-    "export": "slidev export"
+    "export": "slidev export",
+    "remote": "slidev --remote",
+    "remote:pass": "slidev --remote=1234"
   },
   "dependencies": {
     "@slidev/cli": "^52.0.0",
