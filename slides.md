@@ -125,7 +125,7 @@ fonts:
 <Reveal from="left" :delay="1500"><span class="chip">💻 Электроника</span></Reveal>
 <Reveal from="left" :delay="1800"><span class="chip">🏭 Ниаршоринг</span></Reveal>
 </div>
-<Photo src="/img/monterrey.jpg" from="right" :delay="1400" style="position:absolute;right:3rem;bottom:2.2rem;width:22rem;height:13rem" caption="Монтеррей" />
+<Photo src="/img/monterrey.jpg" from="right" :delay="1400" style="position:absolute;right:3rem;bottom:2.2rem;width:18rem;height:11rem" caption="Монтеррей" />
 
 <!--
 Торговые войны США и Китая: корпорации переносят заводы поближе к дому. Мексика — главный «сборочный цех» с десятками миллиардов инвестиций.
@@ -174,7 +174,7 @@ fonts:
 <div class="left">
 <Reveal from="down" :delay="300"><div class="kicker">Перу · Боливия · Эквадор</div></Reveal>
 <Reveal from="blur" :delay="700"><h1>Замкнутый <span class="u">круг</span></h1></Reveal>
-<div class="row" style="flex-wrap:wrap;margin-top:1rem;align-items:center;gap:.6rem">
+<div class="row" style="flex-wrap:wrap;margin-top:1rem;align-items:center;gap:.2rem .6rem;max-width:44rem">
 <Reveal from="left" :delay="1200"><span class="chip">⛏ Экспорт сырья</span></Reveal>
 <Reveal from="zoom" :delay="1500"><span class="arrow">→</span></Reveal>
 <Reveal from="left" :delay="1800"><span class="chip">📜 Реформы</span></Reveal>
@@ -219,7 +219,7 @@ fonts:
 <Reveal from="left" :delay="1950"><span class="chip">🍬 Сахар</span></Reveal>
 <Reveal from="up" :delay="2500"><div class="sub" style="margin-top:.8rem">Деиндустриализация: «ферма и рудник» мира</div></Reveal>
 </div>
-<Photo src="/img/santos.jpg" from="down" :delay="2000" style="position:absolute;right:3rem;bottom:2.2rem;width:21rem;height:13rem" caption="Порт Сантус" />
+<Photo src="/img/santos.jpg" from="down" :delay="2000" style="position:absolute;right:3rem;bottom:2.2rem;width:19rem;height:11.5rem" caption="Порт Сантус" />
 
 <!--
 Главный экспортёр сои, говядины, кофе и сахара. Сильная промышленность в прошлом уступает место сырью; бюрократия и налоги тормозят внутренний бизнес.
@@ -235,13 +235,13 @@ fonts:
 <Reveal from="blur" :delay="600"><h1>Литиевая <span class="u">лихорадка</span></h1></Reveal>
 </div>
 <div class="row" style="gap:1.2rem;margin-top:.6rem">
-<Reveal from="up" :delay="1100"><div class="card us stat" style="width:13.5rem"><div class="big-n" style="color:var(--us)"><Count :to="50" prefix="≈" suffix="%" :delay="1200" /></div><div class="big-l">мировых запасов лития</div></div></Reveal>
-<Reveal from="up" :delay="1500"><div class="card cn stat" style="width:13.5rem"><div class="big-n" style="color:var(--cn)"><Count :to="33" prefix=">" suffix="%" :delay="1600" /></div><div class="big-l">запасов меди</div></div></Reveal>
+<Reveal from="up" :delay="1100"><div class="card us stat" style="width:15rem"><div class="big-n" style="color:var(--us)"><Count :to="50" prefix="≈" suffix="%" :delay="1200" /></div><div class="big-l">мировых запасов лития</div></div></Reveal>
+<Reveal from="up" :delay="1500"><div class="card cn stat" style="width:15rem"><div class="big-n" style="color:var(--cn)"><Count :to="33" prefix=">" suffix="%" :delay="1600" /></div><div class="big-l">запасов меди</div></div></Reveal>
 </div>
 <Reveal from="up" :delay="2200"><div class="sub" style="margin-top:1rem">Вызов: перерабатывать у себя, а не вывозить руду</div></Reveal>
 </div>
 
-<Photo src="/img/atacama.jpg" from="left" :delay="1800" style="position:absolute;right:3rem;bottom:2.2rem;width:20rem;height:12rem" caption="Салар-де-Атакама" />
+<Photo src="/img/atacama.jpg" from="left" :delay="1800" style="position:absolute;right:3rem;bottom:2.2rem;width:18rem;height:11rem" caption="Салар-де-Атакама" />
 
 <!--
 Литиевый треугольник: Чили, Аргентина, Боливия. Без лития и меди невозможны электромобили и современная энергетика.
@@ -291,14 +291,14 @@ fonts:
 
 ---
 
-<div class="kicker">Пять веков</div>
+<div class="kicker">Эволюция сырьевой модели</div>
 
-# Форма меняется — <span class="u">суть та же</span>
+# Пять веков — <span class="u">одна суть</span>
 
 <div class="grid3" style="margin-top:1rem">
-<Reveal from="up" :delay="400"><div style="view-transition-name:vc1"><Photo src="/img/potosi.jpg" from="up" :delay="400" style="height:13rem" /><div class="card us" style="margin-top:.6rem"><b>XVI век</b>серебро · сахар</div></div></Reveal>
-<Reveal from="up" :delay="1000"><div style="view-transition-name:vc2"><Photo src="/img/chuqui.jpg" from="up" :delay="1000" style="height:13rem" /><div class="card gd" style="margin-top:.6rem"><b>XX век</b>нефть · медь · бананы</div></div></Reveal>
-<Reveal from="up" :delay="1600"><div style="view-transition-name:vc3"><Photo src="/img/uyuni.jpg" from="up" :delay="1600" style="height:13rem" /><div class="card cn" style="margin-top:.6rem"><b>XXI век</b>литий · соя · вода</div></div></Reveal>
+<Reveal from="up" :delay="400"><div style="view-transition-name:vc1"><Photo src="/img/potosi.jpg" from="up" :delay="400" style="height:11rem" /><div class="card us" style="margin-top:.6rem"><b>XVI век</b>серебро · сахар</div></div></Reveal>
+<Reveal from="up" :delay="1000"><div style="view-transition-name:vc2"><Photo src="/img/chuqui.jpg" from="up" :delay="1000" style="height:11rem" /><div class="card gd" style="margin-top:.6rem"><b>XX век</b>нефть · медь · бананы</div></div></Reveal>
+<Reveal from="up" :delay="1600"><div style="view-transition-name:vc3"><Photo src="/img/uyuni.jpg" from="up" :delay="1600" style="height:11rem" /><div class="card cn" style="margin-top:.6rem"><b>XXI век</b>литий · соя · вода</div></div></Reveal>
 </div>
 
 <!--

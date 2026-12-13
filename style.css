@@ -232,4 +232,21 @@ li, .slidev-layout li { font-size: 1.5rem; }
 .ring .fg { stroke:url(#g); stroke-dasharray:565; stroke-dashoffset:565; animation: ringfill 2.4s cubic-bezier(.2,.8,.2,1) .6s forwards; }
 @keyframes ringfill { to { stroke-dashoffset:283; } }
 .credits-grid { columns:2; font-size:.8rem; }
-.left.narrow { max-width: 52%; } .left.narrow .sub { font-size: 1.25rem; }
+.left.narrow { max-width: 54%; } .left.narrow .sub { font-size: 1.25rem; }
+
+/* laptop: bigger text */
+h1 { font-size: 3.5rem !important; }
+.kicker { font-size: 1.25rem; }
+.hero { font-size: 5rem; }
+.sub { font-size: 1.9rem; }
+.left.narrow .sub { font-size: 1.55rem; }
+.chip { font-size: 1.6rem; padding: .45rem 1.3rem; }
+.card { font-size: 1.55rem; }
+.card b { font-size: 1.9rem; }
+.big-n { font-size: 4.2rem; }
+.stat .big-n { font-size: 3.4rem; }
+.big-l, .stat .big-l { font-size: 1.35rem; }
+.huge { font-size: 8rem; }
+.ph figcaption { font-size: 1rem; }
+.arrow { font-size: 2.6rem; }
+.credit { font-size: 1rem; }
