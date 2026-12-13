@@ -1,4 +1,6 @@
 <script setup>
+const B = import.meta.env.BASE_URL.replace(/\/$/, '')
+const u = (p) => (p && p.startsWith('/') ? B + p : p)
 import { useIsSlideActive } from '@slidev/client'
 defineProps({
   src: { type: String, required: true },
@@ -10,7 +12,7 @@ const active = useIsSlideActive()
 
 <template>
   <div :class="['bgp', { on: active }]">
-    <img :src="src" />
+    <img :src="u(src)" />
     <div class="bgp-shade" :style="{ background: `linear-gradient(90deg, ${tint}f2 0%, ${tint}${Math.round(dim * 255).toString(16).padStart(2, '0')} 55%, ${tint}55 100%)` }"></div>
   </div>
 </template>

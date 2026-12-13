@@ -1,4 +1,6 @@
 <script setup>
+const B = import.meta.env.BASE_URL.replace(/\/$/, '')
+const u = (p) => (p && p.startsWith('/') ? B + p : p)
 import { useIsSlideActive } from '@slidev/client'
 defineProps({ left: String, right: String })
 const active = useIsSlideActive()
@@ -6,8 +8,8 @@ const active = useIsSlideActive()
 
 <template>
   <div :class="['split', { on: active }]">
-    <div class="half hl"><img :src="left" /></div>
-    <div class="half hr"><img :src="right" /></div>
+    <div class="half hl"><img :src="u(left)" /></div>
+    <div class="half hr"><img :src="u(right)" /></div>
     <div class="slash"></div>
     <div class="split-shade"></div>
   </div>

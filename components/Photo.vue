@@ -1,4 +1,6 @@
 <script setup>
+const B = import.meta.env.BASE_URL.replace(/\/$/, '')
+const u = (p) => (p && p.startsWith('/') ? B + p : p)
 import { useIsSlideActive } from '@slidev/client'
 defineProps({
   src: { type: String, required: true },
@@ -14,7 +16,7 @@ const active = useIsSlideActive()
 
 <template>
   <figure :class="['ph', 'ph-' + from, { on: active || !!morph }]" :style="{ transitionDelay: active ? delay + 'ms' : '0ms', viewTransitionName: morph || 'none' }">
-    <img :src="src" :class="'kb-' + kb" :style="{ objectPosition: pos }" />
+    <img :src="u(src)" :class="'kb-' + kb" :style="{ objectPosition: pos }" />
     <figcaption v-if="caption" :style="{ transitionDelay: active ? (delay + 700) + 'ms' : '0ms' }">{{ caption }}</figcaption>
   </figure>
 </template>
