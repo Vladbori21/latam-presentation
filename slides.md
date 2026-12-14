@@ -342,31 +342,31 @@ fonts:
 
 ---
 
-<div class="kicker">Фото</div>
+<div class="kicker" style="margin-top:0">Фото · Wikimedia Commons</div>
 
-# Источники
+<h1 style="font-size:2.2rem !important;margin-bottom:.5rem !important">Источники</h1>
 
-<div class="credits-grid credit">
-<div><i>rio</i> · Arne Müseler · CC BY-SA 3.0 de · Wikimedia Commons</div>
-<div><i>potosi</i> · Jbmurray · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>cusco</i> · Diego Delso · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>salvador</i> · Paul R. Burley · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>favela</i> · Alex Vieira from SP, BR · CC BY 2.0 · Wikimedia Commons</div>
-<div><i>monterrey</i> · Daniel Escobedo · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>maquila</i> · Isaacvp · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>border</i> · Tomascastelazo · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>caravan</i> · Wotancito · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>maracaibo</i> · Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons</div>
-<div><i>caracas</i> · Wilfredo Rodríguez (Wilfredor) · CC0 · Wikimedia Commons</div>
-<div><i>lapaz</i> · Wawitasny7 · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>santiago</i> · 3BRBS · CC BY-SA 3.0 · Wikimedia Commons</div>
-<div><i>baires</i> · Dpalma01 · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>soy</i> · Coordenação-Geral de Observação da Terra/INPE · CC BY-SA 2.0 · Wikimedia Commons</div>
-<div><i>santos</i> · Photograph by Mike Peel (www.mikepeel.net). · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>uyuni</i> · Diego Delso · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>atacama</i> · Coordenação-Geral de Observação da Terra/INPE · CC BY-SA 2.0 · Wikimedia Commons</div>
-<div><i>chuqui</i> · Diego Delso · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>panama</i> · GameOfLight · CC BY-SA 3.0 · Wikimedia Commons</div>
-<div><i>machu</i> · Diego Delso · CC BY-SA 4.0 · Wikimedia Commons</div>
-<div><i>amazon</i> · lubasi · CC BY-SA 2.0 · Wikimedia Commons</div>
+<div class="credits3">
+<div><i>Christ the Redeemer - Cristo Redentor </i><br>Arne Müseler · CC BY-SA 3.0 de</div>
+<div><i>Cerro Rico over Potosí, Bolivia.jpg</i><br>Jbmurray · CC BY-SA 4.0</div>
+<div><i>Catedral, Plaza de Armas, Cusco, Perú,</i><br>Diego Delso · CC BY-SA 4.0</div>
+<div><i>Largo do Pelourinho Salvador 2019-9754</i><br>Paul R. Burley · CC BY-SA 4.0</div>
+<div><i>Comunidade da Favela Paraisópolis (325</i><br>Alex Vieira from SP, BR · CC BY 2.0</div>
+<div><i>Skyline de Monterrey.jpg</i><br>Daniel Escobedo · CC BY-SA 4.0</div>
+<div><i>Industria maquiladora en Tlaxcala 01.j</i><br>Isaacvp · CC BY-SA 4.0</div>
+<div><i>Mexico-US border at Tijuana.jpg</i><br>Tomascastelazo · CC BY-SA 4.0</div>
+<div><i>Caravana migrante 13.jpg</i><br>Wotancito · CC BY-SA 4.0</div>
+<div><i>Oil tanker crossing the bridge over La</i><br>Wilfredo Rodríguez (Wilfredor) · CC0</div>
+<div><i>Panoramic view of Caracas 3.jpg</i><br>Wilfredo Rodríguez (Wilfredor) · CC0</div>
+<div><i>Conflictos sociales de mayo, La Paz 07</i><br>Wawitasny7 · CC BY-SA 4.0</div>
+<div><i>Gran Santiago Tower, Views from San Cr</i><br>3BRBS · CC BY-SA 3.0</div>
+<div><i>Obelisco de Buenos Aires at sunset.jpg</i><br>Dpalma01 · CC BY-SA 4.0</div>
+<div><i>Alto Taquari.jpg</i><br>Coordenação-Geral de Observação da · CC BY-SA 2.0</div>
+<div><i>At Santos, Brazil 2017 020.jpg</i><br>Photograph by Mike Peel (www.mikep · CC BY-SA 4.0</div>
+<div><i>Salar de Uyuni, Bolivia, 2016-02-04, D</i><br>Diego Delso · CC BY-SA 4.0</div>
+<div><i>Salar de Atacama, Chile.jpg</i><br>Coordenação-Geral de Observação da · CC BY-SA 2.0</div>
+<div><i>Mina de Chuquicamata, Calama, Chile, 2</i><br>Diego Delso · CC BY-SA 4.0</div>
+<div><i>Miraflores Locks Panama canal.jpg</i><br>GameOfLight · CC BY-SA 3.0</div>
+<div><i>Machu Picchu, Perú, 2015-07-30, DD 47.</i><br>Diego Delso · CC BY-SA 4.0</div>
+<div><i>Aerial view of the Amazon Rainforest.j</i><br>lubasi · CC BY-SA 2.0</div>
 </div>
